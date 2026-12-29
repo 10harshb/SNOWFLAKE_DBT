@@ -5,7 +5,7 @@
    START_STATION_NAME AS STATION_NAME,
    START_LAT AS STATION_LAT,
    START_LNG AS STATION_LNFG
-from {{ source('demo','bike') }}
+from {{ ref('stg_bike') }}
 Where started_at!='started_at'
 )
 
